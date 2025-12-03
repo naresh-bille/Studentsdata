@@ -1,0 +1,196 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Aarav Sharma",
+      "dateOfBirth": "2002-03-15",
+      "email": "aarav.sharma01@example.com",
+      "phone": "9876102301",
+      "address": "12 MG Road, Bengaluru, Karnataka"
+    },
+    {
+      "id": "2",
+      "name": "Diya Patel",
+      "dateOfBirth": "2001-11-22",
+      "email": "diya.patel02@example.com",
+      "phone": "9823147852",
+      "address": "45 Satellite Area, Ahmedabad, Gujarat"
+    },
+    {
+      "id": "3",
+      "name": "Rohan Mehta",
+      "dateOfBirth": "2003-06-09",
+      "email": "rohan.mehta03@example.com",
+      "phone": "9832049123",
+      "address": "89 Park Street, Kolkata, West Bengal"
+    },
+    {
+      "id": "4",
+      "name": "Sanya Verma",
+      "dateOfBirth": "2002-12-05",
+      "email": "sanya.verma04@example.com",
+      "phone": "9876234509",
+      "address": "22 Civil Lines, Jaipur, Rajasthan"
+    },
+    {
+      "id": "5",
+      "name": "Karthik Reddy",
+      "dateOfBirth": "2001-08-17",
+      "email": "karthik.reddy05@example.com",
+      "phone": "9901456723",
+      "address": "77 Jubilee Hills, Hyderabad, Telangana"
+    },
+    {
+      "id": "6",
+      "name": "Meera Nair",
+      "dateOfBirth": "2003-02-11",
+      "email": "meera.nair06@example.com",
+      "phone": "9847023198",
+      "address": "5 Marine Drive, Kochi, Kerala"
+    },
+    {
+      "id": "7",
+      "name": "Yash Gupta",
+      "dateOfBirth": "2002-09-29",
+      "email": "yash.gupta07@example.com",
+      "phone": "9819023456",
+      "address": "18 Andheri West, Mumbai, Maharashtra"
+    },
+    {
+      "id": "8",
+      "name": "Priya Singh",
+      "dateOfBirth": "2001-05-20",
+      "email": "priya.singh08@example.com",
+      "phone": "9876541023",
+      "address": "204 Gomti Nagar, Lucknow, Uttar Pradesh"
+    },
+    {
+      "id": "9",
+      "name": "Harsh Malhotra",
+      "dateOfBirth": "2003-04-03",
+      "email": "harsh.malhotra09@example.com",
+      "phone": "9812345690",
+      "address": "33 Sector 17, Chandigarh"
+    },
+    {
+      "id": "10",
+      "name": "Ishita Bose",
+      "dateOfBirth": "2002-10-12",
+      "email": "ishita.bose10@example.com",
+      "phone": "9833157089",
+      "address": "55 Salt Lake, Kolkata, West Bengal"
+    },
+    {
+      "id": "11",
+      "name": "Nikhil Kumar",
+      "dateOfBirth": "2001-07-06",
+      "email": "nikhil.kumar11@example.com",
+      "phone": "9871204598",
+      "address": "72 Rajendra Nagar, Patna, Bihar"
+    },
+    {
+      "id": "12",
+      "name": "Ananya Rao",
+      "dateOfBirth": "2003-01-19",
+      "email": "ananya.rao12@example.com",
+      "phone": "9845092317",
+      "address": "90 Indiranagar, Bengaluru, Karnataka"
+    },
+    {
+      "id": "13",
+      "name": "Vikram Sahu",
+      "dateOfBirth": "2002-04-27",
+      "email": "vikram.sahu13@example.com",
+      "phone": "9823045781",
+      "address": "66 Telibandha, Raipur, Chhattisgarh"
+    },
+    {
+      "id": "14",
+      "name": "Sneha Desai",
+      "dateOfBirth": "2001-09-14",
+      "email": "sneha.desai14@example.com",
+      "phone": "9867543098",
+      "address": "120 Alkapuri, Vadodara, Gujarat"
+    },
+    {
+      "id": "15",
+      "name": "Arjun Pillai",
+      "dateOfBirth": "2002-03-02",
+      "email": "arjun.pillai15@example.com",
+      "phone": "9847002134",
+      "address": "3 Kowdiar, Thiruvananthapuram, Kerala"
+    },
+    {
+      "id": "16",
+      "name": "Ritika Kapoor",
+      "dateOfBirth": "2003-11-30",
+      "email": "ritika.kapoor16@example.com",
+      "phone": "9819045623",
+      "address": "48 Punjabi Bagh, New Delhi"
+    },
+    {
+      "id": "17",
+      "name": "Manish Jadhav",
+      "dateOfBirth": "2001-06-25",
+      "email": "manish.jadhav17@example.com",
+      "phone": "9823456701",
+      "address": "14 FC Road, Pune, Maharashtra"
+    },
+    {
+      "id": "18",
+      "name": "Pooja Yadav",
+      "dateOfBirth": "2002-12-18",
+      "email": "pooja.yadav18@example.com",
+      "phone": "9876104578",
+      "address": "80 Sector 10, Noida, Uttar Pradesh"
+    },
+    {
+      "id": "19",
+      "name": "Sameer Khan",
+      "dateOfBirth": "2003-07-21",
+      "email": "sameer.khan19@example.com",
+      "phone": "9812203985",
+      "address": "50 Charminar Road, Hyderabad, Telangana"
+    },
+    {
+      "id": "20",
+      "name": "Lavanya Iyer",
+      "dateOfBirth": "2002-02-08",
+      "email": "lavanya.iyer20@example.com",
+      "phone": "9845098761",
+      "address": "21 T Nagar, Chennai, Tamil Nadu"
+    },
+    {
+      "id": "21",
+      "name": "Naresh",
+      "dateOfBirth": "2001-12-05",
+      "email": "nareshbille@example.com",
+      "phone": "9823147852",
+      "address": "45 Satellite Area, Ananthapur, Ap"
+    },
+    {
+      "id": "22",
+      "name": "gopi",
+      "dateOfBirth": "2025-12-03",
+      "email": "gopi123@gmail.com",
+      "phone": "9876543210",
+      "address": "POOLAOBAIAHPALLI Village TADIMARRI Mandal DR NO 3 1B BC COLONY"
+    },
+    {
+      "id": "23",
+      "name": "Arun",
+      "dateOfBirth": "2025-12-10",
+      "email": "aruna@gmai.com",
+      "phone": "0987654321",
+      "address": "kpgb hyd"
+    },
+    {
+      "id": "24",
+      "name": "tarun akuleti",
+      "dateOfBirth": "2025-01-28",
+      "email": "tarunakuleti12@gmail.com",
+      "phone": "4509876543",
+      "address": "balllari"
+    }
+  ]
+}
